@@ -1,0 +1,6 @@
+# Local Sites preview and duplicate deployment output
+birthday-site/
+*.tar.gz
+__pycache__/
+.DS_Store
+Thumbs.db

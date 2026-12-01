@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a72035">
+  <meta name="description" content="Một món quà sinh nhật nhỏ, gói ghém trong những khoảnh khắc thật đẹp.">
+  <title>Một ngày dành riêng cho cậu ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#home" aria-label="Về đầu trang"><span>♡</span> for you.</a><time class="header-birthday" datetime="12-02"><span>02</span><span>THÁNG<br>12</span></time><a class="nav-link" href="#letter">Có thư gửi cậu <span>♡</span></a></header>
+  <main id="home">
+    <section class="intro" aria-labelledby="title">
+      <img class="rose-ornament hero-rose-left" src="assets/vintage-roses.png" alt="" aria-hidden="true" width="1303" height="1200">
+      <img class="rose-ornament hero-rose-right" src="assets/vintage-roses.png" alt="" aria-hidden="true" width="1303" height="1200">
+      <p class="eyebrow">MỘT NGÀY THẬT ĐẶC BIỆT</p>
+      <h1 id="title">Happy<br><em>Birthday!</em><span class="title-star" aria-hidden="true">✧</span></h1>
+      <p class="intro-copy">Thêm một tuổi mới, thêm thật nhiều niềm vui.<br>Và vẫn là cậu — theo cách rực rỡ nhất.</p>
+      <a class="primary-link" href="#memories">Một chút kỷ niệm, dành cho cậu</a>
+      <div class="intro-bottom"><span>GÓI GHÉM BẰNG TẤT CẢ YÊU THƯƠNG</span><span class="intro-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" focusable="false"><path d="M16 3v26M3 16h26M6.8 6.8l18.4 18.4M6.8 25.2L25.2 6.8"/></svg></span><span>MỘT MÓN QUÀ NHO NHỎ</span></div>
+    </section>
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <p class="eyebrow">NHỮNG ĐIỀU MUỐN GIỮ LẠI</p>
+      <h2 id="memories-title">Từng khoảnh khắc.<br><em>Một trái tim.</em></h2>
+      <p class="section-copy">Những mảnh ghép nhỏ, gom thành một trái tim.</p>
+      <div class="heart" id="heart" aria-label="17 tấm ảnh lớn nhỏ ghép thành hình trái tim"></div>
+      <p class="photo-hint"><span>♡</span> Chạm vào một tấm ảnh để nhìn gần hơn</p>
+      <div class="heart-dedication"><span>GỬI CẬU TẤT CẢ YÊU THƯƠNG</span><em>Hôm nay, và cả những ngày sau.</em></div>
+    </section>
+    <section class="more-memories" aria-labelledby="more-memories-title">
+      <div class="editorial-masthead"><span>THE BIRTHDAY EDIT</span><span>MỘT CHÚT RỰC RỠ, DÀNH RIÊNG CHO CẬU</span></div>
+      <div class="editorial-heading">
+        <h2 id="more-memories-title">Rực rỡ,<br><em>theo cách của cậu.</em></h2>
+        <p>Có những khoảnh khắc chẳng cần điều gì thật lớn lao. Chỉ cần cậu ở đó, mỉm cười và là chính mình — vậy là đủ đẹp rồi.</p>
+      </div>
+      <div class="memories-and-music">
+      <div class="editorial-spread" id="memory-strip" aria-label="Bộ ba ảnh kỷ niệm">
+        <figure class="editorial-feature">
+          <div data-memory-index="18"></div>
+          <figcaption><span>THE COVER PORTRAIT</span><p>Một chút sắc đỏ.<br>Một phiên bản thật rạng rỡ của cậu.</p></figcaption>
+        </figure>
+        <div class="editorial-aside">
+          <div class="editorial-pair">
+            <figure><div data-memory-index="17"></div><figcaption><span>NHỮNG NGÀY THẬT ĐẸP</span><p>Giữ một chút dịu dàng.</p></figcaption></figure>
+            <figure><div data-memory-index="19"></div><figcaption><span>NHỮNG NIỀM VUI NHỎ</span><p>Và một chút thảnh thơi.</p></figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <aside class="record-player" id="record-player" aria-labelledby="song-title">
+        <p class="eyebrow">MỘT GIAI ĐIỆU DÀNH CHO CẬU</p>
+        <div class="turntable" aria-hidden="true">
+          <div class="vinyl"><div class="vinyl-label"><img src="assets/vintage-roses.png" alt="" width="100" height="92"><span>FOR YOU</span><i></i></div></div>
+          <div class="tonearm"><span></span></div>
+        </div>
+        <p class="record-kicker">THE BIRTHDAY RECORD</p>
+        <h3 id="song-title">Happy Birthday to You</h3>
+        <p class="song-description">Một bản nhạc không lời, một lời chúc thật vui.</p>
+        <audio id="birthday-audio" preload="metadata" src="assets/happy-birthday.wav"></audio>
+        <div class="music-timeline"><label class="sr-only" for="music-seek">Vị trí phát nhạc</label><input id="music-seek" type="range" min="0" max="100" value="0" step="0.1" disabled><div class="music-times"><span id="music-current">0:00</span><span id="music-duration">0:00</span></div></div>
+        <div class="music-controls">
+          <button id="music-restart" class="music-secondary" aria-label="Phát lại từ đầu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7v5h5M5.5 11A7 7 0 1 1 6 17"/></svg></button>
+          <button id="music-toggle" class="music-toggle" aria-label="Phát nhạc sinh nhật"><svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg></button>
+          <button id="music-repeat" class="music-secondary" aria-label="Lặp lại bài hát" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m16 3 4 4-4 4M20 7H8a4 4 0 0 0-4 4m4 10-4-4 4-4M4 17h12a4 4 0 0 0 4-4"/></svg></button>
+        </div>
+        <p id="music-status" class="music-status" role="status">Chạm nút phát để nghe lời chúc bằng âm nhạc.</p>
+      </aside>
+      </div>
+      <div class="editorial-endnote"><span>TO BE CONTINUED</span><p>Còn những kỷ niệm mới, mình cùng viết tiếp nhé.</p><span aria-hidden="true">♡</span></div>
+    </section>
+    <section class="letter-section" id="letter" aria-labelledby="letter-title">
+      <img class="rose-ornament letter-rose-left" src="assets/vintage-roses.png" alt="" aria-hidden="true" width="1303" height="1200" loading="lazy">
+      <img class="rose-ornament letter-rose-right" src="assets/vintage-roses.png" alt="" aria-hidden="true" width="1303" height="1200" loading="lazy">
+      <svg class="baroque-flourish" aria-hidden="true" focusable="false" width="106" height="35" viewBox="0 0 106 35" fill="none" stroke="currentColor" stroke-width="1"><path d="M53 26C43 23 44 5 34 7c-9 2-5 14 2 10 4-3-2-9-8-5-7 6-12 15-21 9-7-5 2-12 5-7M53 26C63 23 62 5 72 7c9 2 5 14-2 10-4-3 2-9 8-5 7 6 12 15 21 9 7-5-2-12-5-7M53 26c-5-10-4-17 0-22 4 5 5 12 0 22Z"/></svg>
+      <div class="letter-heading"><p class="eyebrow">ĐỂ DÀNH CHO TUỔI MỚI</p><h2 id="letter-title">Cậu có <em>một lá thư.</em></h2><p class="section-copy">Một vài lời nhỏ thôi, nhưng đều từ tận đáy lòng.</p></div>
+      <div class="envelope" id="envelope"><div class="envelope-lines" aria-hidden="true"></div><span class="envelope-caption">Gửi cậu, vào ngày đặc biệt nhất</span><button class="seal" id="open-letter" aria-expanded="false" aria-controls="birthday-letter"><span aria-hidden="true">♡</span><span class="sr-only">Mở thiệp sinh nhật</span></button><span class="envelope-bottom">WITH LOVE, ALWAYS</span></div>
+      <article class="letter" id="birthday-letter" hidden>
+        <span class="letter-heart" aria-hidden="true">♡</span><p class="salutation">Gửi cậu,</p>
+        <h3>Chúc mừng sinh nhật nhé!</h3>
+        <p>Chúc cậu một tuổi mới thật dịu dàng, có những ngày bình yên, những niềm vui bất ngờ và thật nhiều lý do để mỉm cười.</p>
+        <p>Mong cậu luôn đủ can đảm để theo đuổi điều mình thích, đủ tự tin để là chính mình, và luôn được yêu thương theo cách cậu xứng đáng.</p>
+        <p>Cảm ơn vì đã có mặt, vì những câu chuyện, những tiếng cười và những khoảnh khắc thật đẹp. Hy vọng chúng mình sẽ còn có thêm thật nhiều kỷ niệm cùng nhau.</p>
+        <p>Hôm nay là ngày của cậu.<br>Cứ hạnh phúc và rực rỡ thật nhiều nhé!</p>
+        <div class="signature handwritten-signoff"><p>Thương mến,</p><img src="assets/signature-black.png" alt="Chữ ký của Lacdong" width="1952" height="800" loading="lazy"></div>
+        <button class="close-letter" id="close-letter">Gấp thư lại ♡</button>
+      </article>
+      <p class="letter-hint" id="letter-hint">Chạm vào trái tim để mở thiệp</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">for you.</a><p>Một ngày đặc biệt. Một người đặc biệt.</p><div class="footer-credit"><span>MADE WITH ♡</span><a href="https://github.com/Lacdong" target="_blank" rel="noopener noreferrer" aria-label="GitHub của Lacdong (mở trong tab mới)">GitHub · Lacdong</a></div></footer>
+  <dialog id="lightbox" aria-label="Xem ảnh kỷ niệm"><button class="lightbox-close" aria-label="Đóng ảnh">×</button><button class="photo-prev" aria-label="Ảnh trước">‹</button><figure><img id="full-photo" alt=""><figcaption id="photo-count"></figcaption></figure><button class="photo-next" aria-label="Ảnh tiếp theo">›</button></dialog>
+</body>
+</html>
